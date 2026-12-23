@@ -1,6 +1,6 @@
 # Hi, I'm Sumbal Zaheer 👋
 
-### Data Analyst | Data Science | Application Support Engineer
+### Data Analyst | Data Scientist | Application Support Engineer
 
 I'm an Electronics Engineering graduate with a strong interest in **Data Analytics, Data Science, Machine Learning, and Business Intelligence**.
 
